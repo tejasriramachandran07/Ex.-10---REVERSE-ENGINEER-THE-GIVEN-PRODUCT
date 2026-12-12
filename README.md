@@ -33,10 +33,11 @@
 ## Input:
 
 ### Output:
+<img width="1600" height="766" alt="empd exp image 4" src="https://github.com/user-attachments/assets/8d149e14-a4a7-4714-9acd-4554d6c79c5a" />
 
 
-### Name:
-### Register Number:
+### Name:TEJASRI R
+### Register Number:26017515
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
